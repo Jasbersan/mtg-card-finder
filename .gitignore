@@ -1,0 +1,14 @@
+# Credenciales
+.env
+
+# Datos de origen (pesan cientos de MB)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor y sistema
+.vscode/
+Thumbs.db
